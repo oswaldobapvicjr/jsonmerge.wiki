@@ -12,9 +12,9 @@
 
 ## Merge JSON documents with a distinct key on an array
 
-> ℹ️ Note: This example uses **json-smart** as JSON provider, but the logic is provider-agnostic.
+> ℹ️ **Note:** This example uses **json-smart** as JSON provider, but the logic is provider-agnostic.
 
-> Suppose you have the following JSON documents previously loaded:
+> Suppose you have the following JSON objects previously loaded:
 >
 >  - **JSONObject json1**
 >
@@ -105,9 +105,9 @@ JSONObject merged = merger.merge(json1, json2,
 
 ## Merge JSON documents with two distinct keys on an array
 
-> ℹ️ Note: This example uses **json-smart** as JSON provider, but the logic is provider-agnostic.
+> ℹ️ **Note:** This example uses **json-smart** as JSON provider, but the logic is provider-agnostic.
 
-> Suppose you have the following JSON documents previously loaded:
+> Suppose you have the following JSON objects previously loaded:
 >
 >  - **JSONObject drive1**
 >
