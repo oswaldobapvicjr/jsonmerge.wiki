@@ -2,8 +2,8 @@
 
 #### New features/enhancements
 
-- `[#08]` **[jsonmerge-core]** Support deep merge of distinct objects inside array path (#6)
-- `[#09]` **[jsonmerge-core]** Additional options for merging arrays (#7)
+- `[#08]` **[jsonmerge-core]** Support deep merge of distinct objects inside array path
+- `[#09]` **[jsonmerge-core]** Additional options for merging arrays
 - `[#10]` **[jsonmerge-core]** Javadoc enhancements
 - `[#13]` **[jsonmerge-core]** Add methods to parse JSON
 - `[#15]` **[jsonmerge-core]** Merge options for deep elements in the document tree
