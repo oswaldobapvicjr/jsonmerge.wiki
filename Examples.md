@@ -51,14 +51,13 @@
 >    }
 >    ````
 
-1. Create a `JsonMerger` of type `net.minidev.json.JSONObject` with the `JsonSmartJsonProvider`:
+1. Create a `JsonMerger` of type `net.minidev.json.JSONObject`:
 
 ````java
 import net.minidev.json.JSONObject;
 import net.obvj.jsonmerge.*;
-import net.obvj.jsonmerge.provider.JsonSmartJsonProvider;
 ...
-JsonMerger<JSONObject> merger = new JsonMerger<>(new JsonSmartJsonProvider());
+JsonMerger<JSONObject> merger = new JsonMerger<>(JSONObject.class);
 ````
 
 2. Merge both objects, defining a distinct key `class` to identify each object inside the `$.agents` list:
@@ -159,14 +158,13 @@ JSONObject merged = merger.merge(json1, json2,
 >    }
 >    ````
 
-1. Create a `JsonMerger` of type `net.minidev.json.JSONObject` with the `JsonSmartJsonProvider`:
+1. Create a `JsonMerger` of type `net.minidev.json.JSONObject`:
 
 ````java
 import net.minidev.json.JSONObject;
 import net.obvj.jsonmerge.*;
-import net.obvj.jsonmerge.provider.JsonSmartJsonProvider;
 ...
-JsonMerger<JSONObject> merger = new JsonMerger<>(new JsonSmartJsonProvider());
+JsonMerger<JSONObject> merger = new JsonMerger<>(JSONObject.class);
 ````
 
 2. Merge both objects, defining two keys `name` and `version` to identify each object inside the `$.files` list:
@@ -312,14 +310,13 @@ JSONObject merged = merger.merge(drive1, drive2,
 >    }
 >    ````
 
-1. Create a `JsonMerger` of type `net.minidev.json.JSONObject` with the `JsonSmartJsonProvider`:
+1. Create a `JsonMerger` of type `net.minidev.json.JSONObject`:
 
 ````java
 import net.minidev.json.JSONObject;
 import net.obvj.jsonmerge.JsonMerger;
-import net.obvj.jsonmerge.provider.JsonSmartJsonProvider;
 ...
-JsonMerger<JSONObject> merger = new JsonMerger<>(new JsonSmartJsonProvider());
+JsonMerger<JSONObject> merger = new JsonMerger<>(JSONObject.class);
 ````
 
 2. Merge both objects, defining custom merge options for each list in the document tree:
