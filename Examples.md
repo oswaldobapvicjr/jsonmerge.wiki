@@ -316,13 +316,13 @@ JSONObject merged = merger.merge(drive1, drive2,
 
 ````java
 import net.minidev.json.JSONObject;
-import net.obvj.jsonmerge.*;
+import net.obvj.jsonmerge.JsonMerger;
 import net.obvj.jsonmerge.provider.JsonSmartJsonProvider;
 ...
 JsonMerger<JSONObject> merger = new JsonMerger<>(new JsonSmartJsonProvider());
 ````
 
-2. Merge both objects, defining custome merge options for each list in the document tree:
+2. Merge both objects, defining custom merge options for each list in the document tree:
 
 > 💡 Hint: Add a static import of `net.obvj.jsonmerge.JsonMergeOption.*` for better readability:
 
