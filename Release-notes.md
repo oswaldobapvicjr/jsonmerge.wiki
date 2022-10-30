@@ -1,3 +1,24 @@
+## 1.2.0 <sup>(2022-10)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.0)
+
+#### New features/enhancements
+
+- `[#14]` **[core]** Add support to **Eclipse Vert.x**
+- `[#18]` **[core]** Introduce new **JsonProviderFactory**
+- `[#19]` **[core]** Parse and merge documents on a single operation
+- `[#24]` **[cli]** Introduce `jsonmerge-cli`
+
+#### Bug fixes
+
+- `[#23]` **[core]** Fix NoClassDefFoundError in **JsonProviderFactory**
+
+#### Security fixes
+
+- `[#20]` **[core]** Upgrade `jackson-databind` to 2.13.4
+- `[#21]` **[core]** Upgrade `jackson-databind` to 2.13.4.2
+- `[#25]` **[core]** Upgrade `vertx-core` to 4.3.4
+
+***
+
 ## 1.1.0 <sup>(2022-09)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.1.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.1.0)
 
 #### New features/enhancements
