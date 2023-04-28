@@ -1,3 +1,17 @@
+## 1.2.1 <sup>(2023-04)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.1)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.1)
+
+#### Security improvements
+
+- `[#35]` **[core]** Upgrade `gson` to 2.10.1
+- `[#40]` **[core]** Upgrade `performetrics` to 2.4.0
+- `[#41]` **[core]** Upgrade `org.json:json` to 20230227
+- `[#44]` **[core]** Upgrade `json-smart` to 2.4.10
+- `[#45]` **[core]** Upgrade `json-path` to 2.8.0
+- `[#46]` **[core]** Upgrade `vert.x-core` to 4.4.1
+- `[#47]` **[core]** Upgrade `jackson-databind` to 2.15.0
+
+***
+
 ## 1.2.0 <sup>(2022-10)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.0)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.0)
 
 #### New features/enhancements
@@ -13,7 +27,6 @@
 
 #### Security fixes
 
-- `[#20]` **[core]** Upgrade `jackson-databind` to 2.13.4
 - `[#21]` **[core]** Upgrade `jackson-databind` to 2.13.4.2
 - `[#25]` **[core]** Upgrade `vertx-core` to 4.3.4
 
