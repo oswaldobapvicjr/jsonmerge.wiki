@@ -1,3 +1,18 @@
+## 1.2.2 <sup>(2024-02)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.2)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.2)
+
+#### Security improvements
+
+- `[#54]` **[core]** Upgrade `json-smart` to 2.5.0
+- `[#62]` **[core]** Upgrade `jackson-databind` to 2.16.1
+- `[#64]` **[core]** Upgrade `json-path` to 2.9.0
+- `[#67]` **[core]** Upgrade `vert.x-core` to 4.5.4
+- `[#68]` **[core]** Upgrade `org.json:json` to 20240205
+
+#### Minor improvements
+- `[#66]` **[core]** Add support to JDK 21 TLS
+
+***
+
 ## 1.2.1 <sup>(2023-04)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.1)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.1)
 
 #### Security improvements
