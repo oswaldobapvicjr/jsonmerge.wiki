@@ -73,7 +73,7 @@ JSONObject merged = merger.merge(json1, json2,
 config:
   sankey:
     showValues: false
-    width: 800
+    width: 680
     height: 180
 ---
 sankey-beta
@@ -205,7 +205,7 @@ JSONObject merged = merger.merge(drive1, drive2,
 config:
   sankey:
     showValues: false
-    width: 800
+    width: 780
     height: 240
 ---
 sankey-beta
