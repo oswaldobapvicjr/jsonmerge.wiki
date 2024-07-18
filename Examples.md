@@ -75,6 +75,7 @@ config:
     showValues: false
     width: 680
     height: 180
+    linkColor: 'source'
 ---
 sankey-beta
 
@@ -205,8 +206,9 @@ JSONObject merged = merger.merge(drive1, drive2,
 config:
   sankey:
     showValues: false
-    width: 780
+    width: 770
     height: 240
+    linkColor: 'source'
 ---
 sankey-beta
 
