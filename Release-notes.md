@@ -1,3 +1,17 @@
+## 1.2.4 <sup>(2025-06)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.4)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.4)
+
+#### Security improvements
+
+- `[#092]` **[core]** Upgrade `json-smart` to 2.5.2
+- `[#099]` **[core]** Upgrade `jackson-databind` to 2.18.3
+- `[#100]` **[core]** Upgrade `gson` to 2.13.1
+- `[#101]` **[core]** Upgrade `vert.x-core` to 4.5.15
+- `[#102]` **[core]** Upgrade test dependencies
+- `[#103]` **[cli]** Upgrade `picocli` to 4.7.7
+
+
+***
+
 ## 1.2.3 <sup>(2024-07)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.3)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.3)
 
 #### Security improvements
