@@ -1,3 +1,22 @@
+## 1.2.5 <sup>(2026-07)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.5)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.5)
+
+#### Security improvements
+
+- `[#109]` **[core]** Upgrade `json-smart` to 2.6.0
+- `[#115]` **[core]** Upgrade `json-path` to 2.10.0
+- `[#125]` **[core]** Upgrade `jackson-databind` to 2.22.1
+- `[#126]` **[core]** Upgrade `gson` to 2.14.0
+- `[#127]` **[core]** Upgrade `json-java` to 20260522
+- `[#128]` **[core]** Upgrade `vert.x-core` to 4.5.29
+
+#### Build & CI/CD
+
+- `[#116]` **[build]** Add Java 25 to build matrix in Maven workflow
+- `[#124]` **[build]** Move from manual release to GitHub Actions
+
+***
+
+
 ## 1.2.4 <sup>(2025-06)</sup> [![Maven Central](https://img.shields.io/maven-central/v/net.obvj/jsonmerge?color=lightseagreen&versionPrefix=1.2.4)](https://search.maven.org/search?q=g:net.obvj%20AND%20a:jsonmerge-*%20AND%20v:1.2.4)
 
 #### Security improvements
