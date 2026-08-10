@@ -75,7 +75,7 @@ config:
     showValues: false
     width: 680
     height: 180
-    linkColor: 'source'
+    linkColor: 'gradient'
 ---
 sankey-beta
 
@@ -208,7 +208,7 @@ config:
     showValues: false
     width: 770
     height: 240
-    linkColor: 'source'
+    linkColor: 'gradient'
 ---
 sankey-beta
 
